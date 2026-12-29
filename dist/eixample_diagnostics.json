@@ -1,0 +1,134 @@
+{
+  "metrics": {
+    "cache_hit:Open Data BCN - Dades urbanístiques de les illes": "yes",
+    "census_district_mismatches": 3,
+    "duplicate_census_rows": 3,
+    "cache_hit:GeoBCN - límit de districte": "yes",
+    "cache_hit:GeoBCN - geometria d’illa": "yes",
+    "census_records": 476,
+    "blocks_with_geometry": 475,
+    "assignment_model": "geographic",
+    "assigned_blocks": 475,
+    "missing_geometry": 1,
+    "rotation_degrees": -44.34111031410532,
+    "grid_meters": 100.0,
+    "origin_x": 3508313.718092189,
+    "origin_y": -2978050.9372416097,
+    "main_width_units": 45.136717446921395,
+    "land_height_units": 27.833910266454332,
+    "sea_y_units": 27.833910266454332,
+    "sea_height_units": 2.2,
+    "total_width_units": 47.136717446921395,
+    "total_height_units": 30.03391026645433,
+    "north_angle": 44.34111031410532,
+    "scale_bar_m": 500,
+    "margin_m": 60.0,
+    "sea_band_m": 220.0,
+    "sea_gap_m": 40.0,
+    "mean_displacement_m": 0.0,
+    "max_displacement_m": 0.0,
+    "distorted_blocks": 0,
+    "images_generated": 476,
+    "image_placeholders": 1,
+    "street_overlay": "generated",
+    "excel_bytes": 47100156,
+    "excel_images": 953,
+    "html_bytes": 31234455,
+    "html_embedded_images": 953,
+    "validation_errors": 0,
+    "validated_blocks": 476
+  },
+  "issue_count": 15,
+  "issues": [
+    {
+      "code": "census_district_mismatch",
+      "message": "Fila 243: nom Eixample però codi de districte 01",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "census_district_mismatch",
+      "message": "Fila 649: codi 02 però nom Sant Martí",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "duplicate_census_row",
+      "message": "Files 243 i 814 descriuen la mateixa illa; se’n conserva una amb avís explícit",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "duplicate_census_row",
+      "message": "Files 782 i 828 descriuen la mateixa illa; se’n conserva una amb avís explícit",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "census_district_mismatch",
+      "message": "Fila 5147: nom Eixample però codi de districte 10",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "duplicate_census_row",
+      "message": "Files 624 i 5147 descriuen la mateixa illa; se’n conserva una amb avís explícit",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "http_error",
+      "message": "GeoBCN - geometria d’illa https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true (intent 1): 500 Server Error: Internal Server Error for url: https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "http_error",
+      "message": "GeoBCN - geometria d’illa https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true (intent 2): 500 Server Error: Internal Server Error for url: https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "http_error",
+      "message": "GeoBCN - geometria d’illa https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true (intent 3): 500 Server Error: Internal Server Error for url: https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true",
+      "severity": "warning",
+      "block_key": null
+    },
+    {
+      "code": "http_failed",
+      "message": "No s’ha pogut descarregar https://geoportal.barcelona.cat/geoBCN/serveis/territori/illes/21161?geometria=true&extensio=true",
+      "severity": "error",
+      "block_key": null
+    },
+    {
+      "code": "invalid_geobcn_response",
+      "message": "Resposta no vàlida per a block_21161",
+      "severity": "error",
+      "block_key": null
+    },
+    {
+      "code": "geometry_not_found",
+      "message": "No hi ha geometria del districte 02 per al codi 21161",
+      "severity": "error",
+      "block_key": "21161"
+    },
+    {
+      "code": "outside_district",
+      "message": "La geometria supera el límit del districte amb tolerància d’1 m",
+      "severity": "warning",
+      "block_key": "12630"
+    },
+    {
+      "code": "missing_geometry_placeholder",
+      "message": "Illa sense geometria collocada en una safata lateral",
+      "severity": "error",
+      "block_key": "21161"
+    },
+    {
+      "code": "image_placeholder",
+      "message": "S’ha generat un marcador per absència de geometria",
+      "severity": "error",
+      "block_key": "21161"
+    }
+  ]
+}

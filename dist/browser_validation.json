@@ -1,0 +1,16 @@
+{
+  "blocks": 476,
+  "visible_neighborhoods": 6,
+  "hidden_neighborhoods": 0,
+  "tray_remains_visible": true,
+  "street_overlay": 1,
+  "load_seconds": 8.134,
+  "page_errors": [],
+  "console_errors": [],
+  "neighborhood_toggle": "ok",
+  "sea_label": "ok",
+  "wheel_zoom": "ok",
+  "zoom_fit_button": "ok",
+  "preview": "dist/eixample_preview.png",
+  "detail": "dist/eixample_detail.png"
+}

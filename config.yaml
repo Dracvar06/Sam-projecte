@@ -1,0 +1,23 @@
+district_code: "02"
+cell_px: 128
+html_cell_px: 96
+master_px: 512
+thumb_px: 128
+large_px: 512
+grid_meters: 100.0
+margin_m: 60.0
+sea_band_m: 220.0
+sea_gap_m: 40.0
+overlay_max_px: 2048
+webp_quality: 78
+jpeg_quality: 85
+min_street_px: 8
+max_street_px: 48
+request_timeout_seconds: 30
+request_retries: 3
+request_delay_seconds: 0.05
+urls:
+  census: "https://opendata-ajuntament.barcelona.cat/data/dataset/8645f8ff-152e-4733-9bff-202f611ef755/resource/b30e365f-b96c-4b32-aff4-ac88276ad79c/download"
+  geobcn: "https://geoportal.barcelona.cat/geoBCN/serveis/territori"
+  icgc_wms: "https://geoserveis.icgc.cat/servei/catalunya/orto-local/wms"
+  carrers_wms: "https://w133.bcn.cat/WMSCARRERER/service.svc/get"
